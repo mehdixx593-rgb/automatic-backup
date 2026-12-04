@@ -22,8 +22,8 @@ A Bash automation script that organizes files into categorized directories, sync
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
-cd YOUR_PROJECT_DIRECTORY
+git https://github.com/mehdixx593-rgb/automatic-backup.git
+cd YOUR_PROJECT_DIRECTORY(you have to create your own)
 ```
 
 Install dependencies (Debian/Kali/Ubuntu):
